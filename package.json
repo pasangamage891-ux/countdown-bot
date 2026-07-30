@@ -1,0 +1,16 @@
+{
+  "name": "al-countdown-bot",
+  "version": "1.0.0",
+  "description": "G.C.E A/L 2027 Countdown Bot with SQLite",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "sqlite3": "^5.1.6"
+  }
+}

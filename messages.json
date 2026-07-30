@@ -1,0 +1,76 @@
+{
+  "milestones": {
+    "1": {
+      "title": "🌟 1 Day Left!",
+      "motivation": "Tomorrow is the big day! Get a good night's sleep!",
+      "color": "#00FF00",
+      "tip": "Eat well, sleep well, and believe in yourself! 💪"
+    },
+    "3": {
+      "title": "🎯 3 Days Left!",
+      "motivation": "72 hours to go! You're ready. Trust your preparation.",
+      "color": "#F39C12",
+      "tip": "Take it easy. Review your notes and relax."
+    },
+    "7": {
+      "title": "⚠️ 7 Days to Go!",
+      "motivation": "One week to the exam! This is the time to believe in yourself.",
+      "color": "#E74C3C",
+      "tip": "Focus on formulas, definitions, and key concepts."
+    },
+    "15": {
+      "title": "💪 15 Days to Go!",
+      "motivation": "Two weeks left! Stay calm, stay confident.",
+      "color": "#1ABC9C",
+      "tip": "Start getting proper sleep. Your brain needs rest."
+    },
+    "30": {
+      "title": "📖 30 Days Remaining!",
+      "motivation": "One month to go! The final sprint is on. Give it your all!",
+      "color": "#9B59B6",
+      "tip": "Revise everything at least twice."
+    },
+    "50": {
+      "title": "🔥 50 Days Left!",
+      "motivation": "Half a hundred days! You've come this far. Don't stop now!",
+      "color": "#E74C3C",
+      "tip": "Intensive revision mode: Focus on high-weightage topics."
+    },
+    "100": {
+      "title": "⚡ 100 Days to Go!",
+      "motivation": "The final stretch! Every second counts. Stay laser-focused!",
+      "color": "#E67E22",
+      "tip": "Practice mock exams under timed conditions."
+    },
+    "200": {
+      "title": "🎯 200 Days Remaining!",
+      "motivation": "You're halfway there! The effort you put in now will pay off.",
+      "color": "#F1C40F",
+      "tip": "Start solving past papers regularly."
+    },
+    "300": {
+      "title": "📚 300 Days Left!",
+      "motivation": "Consistency is key. Every day you study is a step closer to success.",
+      "color": "#2ECC71",
+      "tip": "Divide your syllabus into manageable chunks."
+    },
+    "380": {
+      "title": "🚀 380 Days to Go!",
+      "motivation": "The journey begins! Start strong and stay consistent.",
+      "color": "#3498DB",
+      "tip": "Create a realistic study schedule from day one."
+    }
+  },
+  "daily_tips": [
+    "Start your day with the hardest subject first.",
+    "Review yesterday's lessons before starting new topics.",
+    "Take a 5-minute break every 45 minutes of study.",
+    "Teach what you've learned to someone else.",
+    "Practice one past paper question every morning.",
+    "Write down 3 things you learned today.",
+    "Stay hydrated and take short walks to refresh your mind.",
+    "Focus on understanding concepts, not just memorizing.",
+    "End your study session with a quick revision of key points.",
+    "Progress, not perfection, is the goal."
+  ]
+}
